@@ -1,0 +1,56 @@
+[build-system]
+requires = ["setuptools>=61.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "churnsense-ai"
+version = "0.1.0"
+description = "Explainable Customer Churn Prediction using Machine Learning"
+requires-python = ">=3.10"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "ChurnSense Team" }]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.pyright]
+extraPaths = ["."]
+typeCheckingMode = "strict"
+
+[tool.black]
+line-length = 88
+target-version = ['py310']
+include = '\.pyi?$'
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+src = ["src", "app", "tests", "api"]
+
+[tool.ruff.lint]
+select = [
+    "E",   # pycodestyle errors
+    "W",   # pycodestyle warnings
+    "F",   # pyflakes
+    "I",   # isort
+    "C",   # flake8-comprehensions
+    "B",   # flake8-bugbear
+    "UP",  # pyupgrade
+    "D",   # pydocstyle
+]
+ignore = [
+    "D100", # Missing docstring in public module
+    "D104", # Missing docstring in public package
+    "D203", # 1 blank line required before class docstring
+    "D213", # Multi-line docstring summary should start at the second line
+]
+
+[tool.pytest.ini_options]
+minversion = "7.0"
+
+addopts = "-ra -q --cov=src --cov=api --cov-report=term-missing"
+
+testpaths = ["tests"]
+
+pythonpath = ["."]

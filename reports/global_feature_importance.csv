@@ -1,0 +1,31 @@
+Feature,Mean Absolute SHAP Value
+num__tenure,0.1381218556910671
+num__MonthlyCharges,0.03696725280796953
+num__TotalCharges,7.125531171232473e-17
+cat__DeviceProtection_No internet service,0.0
+cat__PaymentMethod_Electronic check,0.0
+cat__PaymentMethod_Credit card (automatic),0.0
+cat__PaperlessBilling_Yes,0.0
+cat__Contract_Two year,0.0
+cat__Contract_One year,0.0
+cat__StreamingMovies_Yes,0.0
+cat__StreamingMovies_No internet service,0.0
+cat__StreamingTV_Yes,0.0
+cat__StreamingTV_No internet service,0.0
+cat__TechSupport_Yes,0.0
+cat__TechSupport_No internet service,0.0
+cat__DeviceProtection_Yes,0.0
+cat__OnlineBackup_Yes,0.0
+cat__OnlineBackup_No internet service,0.0
+cat__OnlineSecurity_Yes,0.0
+cat__OnlineSecurity_No internet service,0.0
+cat__InternetService_No,0.0
+cat__InternetService_Fiber optic,0.0
+cat__MultipleLines_Yes,0.0
+cat__MultipleLines_No phone service,0.0
+cat__PhoneService_Yes,0.0
+cat__Dependents_Yes,0.0
+cat__Partner_Yes,0.0
+cat__SeniorCitizen_1,0.0
+cat__gender_Male,0.0
+cat__PaymentMethod_Mailed check,0.0
